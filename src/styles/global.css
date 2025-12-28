@@ -1,0 +1,56 @@
+/* Основные цвета для темной темы */
+:root {
+  --primary-bg: #0f0f0f;
+  --secondary-bg: #1a1a1a;
+  --tertiary-bg: #252525;
+  --primary-text: #ffffff;
+  --secondary-text: #b0b0b0;
+  --accent-color: #ff6b6b;
+  --accent-secondary: #4c72ff;
+  --border-color: #333333;
+  --success-color: #51cf66;
+  --warning-color: #fcc419;
+  --danger-color: #ff6b6b;
+  --transition: all 0.3s ease;
+}
+
+body.light-mode {
+  --primary-bg: #ffffff;
+  --secondary-bg: #f5f5f5;
+  --tertiary-bg: #eeeeee;
+  --primary-text: #000000;
+  --secondary-text: #666666;
+  --border-color: #dddddd;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--primary-bg);
+  color: var(--primary-text);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: var(--transition);
+  line-height: 1.6;
+}
+
+/* Scroll styles */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--secondary-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--tertiary-bg);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-color);
+}

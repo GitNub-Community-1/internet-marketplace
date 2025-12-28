@@ -1,0 +1,151 @@
+.about-page {
+  min-height: 100vh;
+}
+
+.about-hero {
+  background: linear-gradient(135deg, rgba(255, 107, 107, 0.1) 0%, rgba(76, 114, 255, 0.1) 100%);
+  padding: 4rem 2rem;
+  text-align: center;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.about-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, var(--accent-color), var(--accent-secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.about-hero p {
+  color: var(--secondary-text);
+  font-size: 1.2rem;
+}
+
+.about-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+.about-section {
+  margin-bottom: 3rem;
+  padding: 2rem;
+  background-color: var(--secondary-bg);
+  border-radius: 12px;
+  border-left: 4px solid var(--accent-color);
+}
+
+.about-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.about-section p {
+  color: var(--secondary-text);
+  line-height: 1.8;
+  margin: 0;
+}
+
+.reasons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin: 1rem 0 0 0;
+}
+
+.reason {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: var(--tertiary-bg);
+  border-radius: 8px;
+}
+
+.reason-icon {
+  font-size: 2rem;
+  min-width: 50px;
+  text-align: center;
+  color: var(--success-color);
+}
+
+.reason h3 {
+  margin: 0 0 0.5rem 0;
+  color: var(--primary-text);
+}
+
+.reason p {
+  margin: 0;
+  color: var(--secondary-text);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.product-categories {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0 0;
+}
+
+.product-categories li {
+  padding: 0.75rem 0;
+  color: var(--secondary-text);
+  border-bottom: 1px solid var(--border-color);
+  font-size: 1.05rem;
+}
+
+.product-categories li:last-child {
+  border-bottom: none;
+}
+
+.contact-info {
+  background: linear-gradient(135deg, var(--secondary-bg), var(--tertiary-bg));
+}
+
+.contact-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.contact-details p {
+  margin: 0 0 0.5rem 0;
+  color: var(--secondary-text);
+}
+
+.contact-details strong {
+  color: var(--accent-color);
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.contact-details a {
+  color: var(--accent-secondary);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.contact-details a:hover {
+  color: var(--accent-color);
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .about-hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .about-container {
+    padding: 1rem;
+  }
+
+  .about-section {
+    padding: 1.5rem;
+  }
+
+  .reasons {
+    grid-template-columns: 1fr;
+  }
+}
